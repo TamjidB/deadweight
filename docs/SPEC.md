@@ -51,7 +51,7 @@ The tool follows the Principles of Social Value published by Social Value Intern
 **House rules for copy and behaviour:**
 - Never show a ratio without its range.
 - Never call a forecast a result. Label every project *forecast* or *evaluative*.
-- Never invent a proxy value. Starter proxies come from cited public sources; anything else is the user's, with their citation.
+- Never invent a proxy value. Library figures come from cited public sources; anything else is the user's, with their citation.
 - Private by default: no backend, no analytics, no third-party requests. Projects are saved as files on the user's computer.
 
 ## 4. Scope
@@ -59,7 +59,7 @@ The tool follows the Principles of Social Value published by Social Value Intern
 **v1 (this scaffold):**
 - Project setup: title, organization, forecast or evaluative, price year, discount rate range.
 - Stakeholders, inputs (cash and in-kind) and outcomes, edited in the browser.
-- Starter proxy library from Canadian public sources (section 6).
+- A library of 25 cited Canadian figures, with search and suggestions (section 6).
 - Calculation engine: present value, NPV, SROI ratio, three scenarios, tornado sensitivity, breakeven, honesty checks.
 - Fictional example project (a supportive housing pilot).
 - Save and open projects as JSON files. Export the impact map as CSV.
@@ -68,7 +68,7 @@ The tool follows the Principles of Social Value published by Social Value Intern
 - Printable report.
 - Export to the Common Impact Data Standard (CIDS).
 - Design pass (Impeccable and Hallmark, as with Salient).
-- More starter proxies, after licence checks (section 6.3).
+- More library figures, after licence checks (section 6.3).
 
 **Not in scope:**
 - Accounts, cloud storage or sharing links.
@@ -178,7 +178,7 @@ The Cabinet Directive on Regulation, under which the Guide sits, is due to be re
 
 ### 5.8 Employment outcomes
 
-Gross wages overstate the value of a job. The Treasury Board Guide notes that the opportunity cost of labour differs from the market wage because of income taxes and Employment Insurance, and gives shadow-wage formulas for labour used by regulatory projects. Those formulas value labour as a *cost*, so v1 does not apply them to outcomes. Instead, the starter wage proxies carry a caveat: value the **change in net income** (wages less lost income support and taxes), and use deadweight for jobs people would have found anyway.
+Gross wages overstate the value of a job. The Treasury Board Guide notes that the opportunity cost of labour differs from the market wage because of income taxes and Employment Insurance, and gives shadow-wage formulas for labour used by regulatory projects. Those formulas value labour as a *cost*, so v1 does not apply them to outcomes. Instead, the library's wage figures carry a caveat: value the **change in net income** (wages less lost income support and taxes), and use deadweight for jobs people would have found anyway. Choosing one opens a helper that asks hours a week and the share of pay kept, so the figure used is a yearly net gain, not an hourly wage.
 
 ### 5.9 Wellbeing
 
@@ -193,35 +193,61 @@ All data files live in `data/` and carry a `meta` block with publisher, edition,
 | File | Source | Licence |
 |---|---|---|
 | `cpi-canada.json` | Statistics Canada, Table 18-10-0005-01, *Consumer Price Index, annual average, not seasonally adjusted*, Canada, all-items (2002=100), vector v41693271 | Statistics Canada Open Licence |
-| `proxies.json` | Starter proxies; see 6.2 | Per entry |
+| `proxies.json` | Figure library; see 6.2 | Per entry |
 | `discount-rates.json` | Treasury Board, *Canada's Cost-Benefit Analysis Guide for Regulatory Proposals* | Government of Canada publication, cited |
 | `quality-of-life.json` | *Quality of Life Framework for Canada*: five domains | Government of Canada publication, cited |
 | `examples/supportive-housing.json` | Fictional project | This repo (MIT) |
 
 The Statistics Canada Open Licence allows use, reproduction and redistribution, including commercially, provided Statistics Canada is acknowledged as the source.
 
-### 6.2 Starter proxies (v1)
+### 6.2 Figure library (v1)
 
-| Proxy | Value | Source |
-|---|---|---|
-| Federal custody, average cost per inmate-day | $428 (2023/2024) | Statistics Canada, Table 35-10-0013-01, Federal jurisdiction |
-| Provincial and territorial custody, average cost per inmate-day | $319 (2023/2024) | Statistics Canada, Table 35-10-0013-01, Provinces and territories |
-| Median hourly wage, all employees | $30.77 (2025) | Statistics Canada, Table 14-10-0064-01 |
-| Average hourly wage, all employees | $36.40 (2025) | Statistics Canada, Table 14-10-0064-01 |
-| Value of a statistical life | $6.5 million (2007) | Treasury Board Cost-Benefit Analysis Guide, citing Policy Research Initiative (2009) |
+| Area | Figure | Value | Source |
+|---|---|---|---|
+| Justice | Provincial and territorial custody: average cost per inmate-day | $319 per inmate-day (2023/2024 fiscal year) | Statistics Canada, Table 35-10-0013-01 |
+| Justice | Federal custody: average cost per inmate-day | $428 per inmate-day (2023/2024 fiscal year) | Statistics Canada, Table 35-10-0013-01 |
+| Justice | Police dispatch: average cost per patrol call-out, Saskatoon | $430 per dispatch (2011) | Community-University Institute for Social Research, University of Saskatchewan |
+| Health | Emergency department visit: direct hospital cost | $158 per visit (2018–2019) | Canadian Institute for Health Information |
+| Health | Emergency department visit: full hospital cost | $304 per visit (2018–2019) | Canadian Institute for Health Information |
+| Housing | Emergency shelter: average cost per bed night, Toronto base shelters | $136 per bed night (2023/24 winter season) | City of Toronto Auditor General |
+| Housing | Average market rent, one-bedroom apartment, Vancouver | $1,806 per month (2025) | Statistics Canada, Table 34-10-0133-01 |
+| Housing | Average market rent, one-bedroom apartment, Calgary | $1,582 per month (2025) | Statistics Canada, Table 34-10-0133-01 |
+| Housing | Average market rent, one-bedroom apartment, Edmonton | $1,301 per month (2025) | Statistics Canada, Table 34-10-0133-01 |
+| Housing | Average market rent, one-bedroom apartment, Winnipeg | $1,232 per month (2025) | Statistics Canada, Table 34-10-0133-01 |
+| Housing | Average market rent, one-bedroom apartment, Toronto | $1,761 per month (2025) | Statistics Canada, Table 34-10-0133-01 |
+| Housing | Average market rent, one-bedroom apartment, Ottawa-Gatineau | $1,543 per month (2025) | Statistics Canada, Table 34-10-0133-01 |
+| Housing | Average market rent, one-bedroom apartment, Montréal | $1,131 per month (2025) | Statistics Canada, Table 34-10-0133-01 |
+| Housing | Average market rent, one-bedroom apartment, Halifax | $1,540 per month (2025) | Statistics Canada, Table 34-10-0133-01 |
+| Work and income | Median hourly wage, all employees, Canada | $30.77 per hour (2025) | Statistics Canada, Table 14-10-0064-01 |
+| Work and income | Average hourly wage, all employees, Canada | $36.40 per hour (2025) | Statistics Canada, Table 14-10-0064-01 |
+| Work and income | Median hourly wage: administrative and financial support occupations | $25.00 per hour (2025) | Statistics Canada, Table 14-10-0417-01 |
+| Work and income | Median hourly wage: assisting occupations in support of health services | $25.00 per hour (2025) | Statistics Canada, Table 14-10-0417-01 |
+| Work and income | Median hourly wage: social, community and education paraprofessionals | $26.00 per hour (2025) | Statistics Canada, Table 14-10-0417-01 |
+| Work and income | Median hourly wage: care providers and public protection support occupations | $21.00 per hour (2025) | Statistics Canada, Table 14-10-0417-01 |
+| Work and income | Median hourly wage: sales and service support occupations | $18.00 per hour (2025) | Statistics Canada, Table 14-10-0417-01 |
+| Work and income | Total welfare income: single adult considered employable, Ontario | $10,242 per person per year (2025) | Maytree |
+| Education | Earnings gap: high school diploma compared with no diploma | $7,600 per person per year (2019 income, 2021 Census) | Statistics Canada, Table 98-10-0411-01 |
+| Education | Earnings gap: postsecondary credential compared with high school diploma | $12,800 per person per year (2019 income, 2021 Census) | Statistics Canada, Table 98-10-0411-01 |
+| Life and safety | Value of a statistical life | $6.5 million per statistical life (2007) | Treasury Board of Canada Secretariat |
 
-Each Statistics Canada proxy records its table, vector and reference period, and is refreshed by `npm run data:fetch`.
+The 17 Statistics Canada figures record their table, vector and reference period, and are refreshed by `npm run data:fetch`. Every figure carries a caveat, an area, the outcomes it fits and what the quantity should count; wages and rents also say how to turn them into a yearly value. `data/README.md` describes the fields and the caveats.
 
-**Caveats carried with the proxies:**
-- *Custody costs are averages*, based on institutional operating costs. A day of custody avoided does not save the average cost unless capacity actually changes, so the marginal saving is usually lower.
+**Finding a figure.** Step 3 searches the library as you type (every word must match the start of a word in a figure's description, fits or source, accents ignored) and, before you type, suggests up to three figures whose *fits* phrases all appear in the outcome as written. It suggests nothing rather than a poor fit. Wages open a helper (hours a week × 52 × share of pay kept), rents another ((market rent − rent paid) × 12); the result becomes the user's own figure at *fairly sure*, with the working in its note. Links to Statistics Canada's data and the Global Value Exchange cover what the library doesn't.
+
+**Caveats carried with the figures:**
+- *Costs are averages*, based on operating costs. A custody day, emergency visit, shelter night or dispatch avoided does not save the average unless capacity actually changes, so the marginal saving is usually lower.
 - *Wages are gross*. See 5.8.
+- *Welfare income is a transfer*: a saving to government and a loss to the person. Count their income net of it.
+- *Rents are market averages*: value the gap, not the rent.
+- *Earnings gaps by education are correlations*: expect a high deadweight.
 - *The value of a statistical life* applies to small risk reductions spread across a population, never to identifiable lives.
 
 ### 6.3 Candidate sources (licence or method checks needed)
 
-- **CMHC**: an SROI framework for affordable housing with 8 impact categories and 23 financial proxies, each tied to a Canadian data source. Check terms of use.
+- **CMHC**: an SROI framework for affordable housing that names impacts, financial proxies and Canadian data sources for each. Check terms of use before drawing values from it.
 - **CIHI Patient Cost Estimator**: hospital costs by condition and province. Check terms of use.
-- **SROI Canada proxy database** and **CUISR (University of Saskatchewan) proxy reports**: useful context, but values date from the 2010s.
+- **Maytree, *Welfare in Canada***: welfare incomes for every province and household type; one is in the library.
+- **SROI Canada proxy database**: useful context, but values date from the 2010s.
 - **Common Impact Data Standard (CIDS)**: export format. Required for organizations funded through the federal Social Finance Fund. Spec and ontology are public on GitHub and Zenodo; licence not yet confirmed.
 
 ## 7. File formats
@@ -284,7 +310,7 @@ A strip of five boxes joined by arrows sits under the project title. Each box sh
 
 1. **What goes in**: title, organization, forecast or looking back, and the inputs table (amount, donated or in-kind).
 2. **Who changes**: stakeholder groups and how each was involved.
-3. **What changes**: one collapsible row per outcome. Questions are in plain language, with the SROI term and its meaning in the margin. Quantity and duration are one number plus *How sure are you?* (sure, fairly sure, rough guess), which maps to the stored range; *Set exact range* edits low and high directly, and any other range shows as the user's own. The proxy is a cited starter figure, the user's own with a source, or no dollar value.
+3. **What changes**: one collapsible row per outcome. Questions are in plain language, with the SROI term and its meaning in the margin. Quantity and duration are one number plus *How sure are you?* (sure, fairly sure, rough guess), which maps to the stored range; *Set exact range* edits low and high directly, and any other range shows as the user's own. The proxy is a cited figure from the library (searched, suggested from the outcome's words, or browsed by area), the user's own with a source, or no dollar value. With a library figure, the quantity question says what to count to match it.
 4. **What would have happened anyway**: per valued outcome, deadweight, displacement, attribution and drop-off as quick picks (0, 10, 20, 30, 40, 50, 75% or other) plus how sure. A 0% that the engine treats as a claim is highlighted until it has a reason.
 5. **What it adds up to**: a sentence with the central ratio, its range and the ratio at 7%; a chart from value before adjustments, through each adjustment, to value counted, against the inputs; *Check these first* (claims, a range crossing 1 : 1, the assumptions that move the ratio most with their breakeven, then warnings), each linking to its question. *Show the working* holds the scenarios, tornado, breakeven table, value by outcome, unvalued outcomes, every other check and the method.
 
@@ -295,7 +321,7 @@ Discount rate and price year are in *Settings*. Actions: *Try the example*, *Sta
 - [ ] Printable report
 - [ ] Common Impact Data Standard export
 - [ ] Design pass
-- [ ] More starter proxies (CMHC housing, CIHI hospital costs), after licence checks
+- [ ] More library figures (CIHI hospital stays, other provinces' welfare incomes), after licence checks
 - [ ] Quality of Life Framework indicators, not just domains
 - [ ] French interface
 - [ ] Multi-year inputs with discounting

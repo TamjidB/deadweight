@@ -1,10 +1,12 @@
 import { useId, useState } from 'react';
 import { cpiFactor, type AdjustmentWaterfall, type Outcome, type Project, type Proxy, type QolDomain } from '@deadweight/engine';
-import { cpiYears, ctx, proxyLibrary, qolDomains } from '../data';
+import { cpiYears, ctx, qolDomains, type LibraryProxy } from '../data';
+import { libraryEntry, projectProxy } from '../figures';
 import { count, money } from '../format';
 import { blankOutcome, outcomeCode, stakeholderName } from '../model';
 import { TERMS } from '../plain';
 import { Estimate, Question, Segmented, TextArea, TextInput } from './fields';
+import { FigureFinder, FitFigure } from './FigureFinder';
 import { Icon } from './Icon';
 
 interface Props {
@@ -136,7 +138,7 @@ function OutcomeEditor({ project, outcome: o, worth, isOpen, onToggle, onChange,
           <Question
             label="How many experience it each year?"
             htmlFor={qtyId}
-            hint={o.proxy ? `Count it in the same unit the dollar figure uses: ${o.proxy.unit.replace(/^per /, '')}.` : 'People, days or visits.'}
+            hint={countHint(o)}
             term={TERMS.quantity}
           >
             <Estimate kind="count" inputId={qtyId} name="How many" unit="a year" value={o.quantity} onChange={(quantity) => onChange({ quantity })} />
@@ -203,25 +205,40 @@ const ownProxy = (project: Project, from?: Proxy | null): Proxy => ({
   caveat: from?.caveat,
 });
 
+/** The quantity has to count what the dollar figure is priced per, or the value is off by a mile. */
+function countHint(o: Outcome): string {
+  if (!o.proxy) return 'People, days or visits.';
+  const lib = libraryEntry(o.proxy.libraryId);
+  return lib ? `Count ${lib.counts}, to match the dollar figure.` : `Count it the way the dollar figure is priced: ${o.proxy.unit}.`;
+}
+
 function ProxyQuestion({ project, outcome: o, onChange }: { project: Project; outcome: Outcome; onChange: (p: Partial<Outcome>) => void }) {
   const [mode, setMode] = useState<ProxyMode>(o.proxy === null ? 'none' : o.proxy.libraryId ? 'library' : 'own');
-  const libId = useId();
   const valueId = useId();
   const factor = o.proxy ? cpiFactor(o.proxy.priceYear, project.priceYear, ctx.cpi) : null;
-  const lib = o.proxy?.libraryId ? proxyLibrary.find((p) => p.id === o.proxy?.libraryId) : undefined;
+  const lib = libraryEntry(o.proxy?.libraryId);
+  const [browsing, setBrowsing] = useState(false);
+  const [fitting, setFitting] = useState<LibraryProxy | null>(null);
   const patchProxy = (p: Partial<Proxy>) => o.proxy && onChange({ proxy: { ...o.proxy, ...p, libraryId: undefined } });
 
   const choose = (m: ProxyMode) => {
     setMode(m);
+    setFitting(null);
     if (m === 'none') onChange({ proxy: null });
     if (m === 'own') onChange({ proxy: ownProxy(project, o.proxy) });
     if (m === 'library' && !o.proxy?.libraryId) onChange({ proxy: null });
   };
-  const pick = (id: string) => {
-    const found = proxyLibrary.find((p) => p.id === id);
-    if (!found) return onChange({ proxy: null });
-    const { id: libraryId, period: _period, ...rest } = found;
-    onChange({ proxy: { ...structuredClone(rest), libraryId } });
+  const pick = (entry: LibraryProxy) => {
+    if (entry.derive) return setFitting(entry);
+    setFitting(null);
+    setBrowsing(false);
+    onChange({ proxy: projectProxy(entry) });
+  };
+  const useFitted = (proxy: Proxy) => {
+    setFitting(null);
+    setBrowsing(false);
+    setMode('own');
+    onChange({ proxy });
   };
 
   return (
@@ -240,21 +257,11 @@ function ProxyQuestion({ project, outcome: o, onChange }: { project: Project; ou
 
       {mode === 'library' && (
         <div className="proxy">
-          <label className="field" htmlFor={libId}>
-            <span className="field-label">Figure</span>
-          </label>
-          <select id={libId} className="input select" value={o.proxy?.libraryId ?? ''} onChange={(e) => pick(e.target.value)}>
-            <option value="" disabled>
-              Choose a figure
-            </option>
-            {proxyLibrary.map((p) => (
-              <option key={p.id} value={p.id}>
-                {p.description}: {money(p.value.central)} {p.unit}
-              </option>
-            ))}
-          </select>
-          {o.proxy && lib && (
+          {fitting ? (
+            <FitFigure entry={fitting} onUse={useFitted} onCancel={() => setFitting(null)} />
+          ) : o.proxy && lib && !browsing ? (
             <div className="citation">
+              <p className="citation-name">{o.proxy.description}</p>
               <p>
                 <span className="figure">{money(o.proxy.value.central)}</span> {o.proxy.unit}, {lib.period ?? o.proxy.priceYear}.
                 {factor !== null && factor !== 1 && (
@@ -283,10 +290,20 @@ function ProxyQuestion({ project, outcome: o, onChange }: { project: Project; ou
                 {o.proxy.source.licence && `. ${o.proxy.source.licence}`}.
               </p>
               {o.proxy.caveat && <p className="caveat">{o.proxy.caveat}</p>}
-              <button type="button" className="text-button" onClick={() => choose('own')}>
-                Use a different figure
-              </button>
+              <p className="count-check">
+                “How many experience it each year?” should count {lib.counts}: now <span className="figure">{count(o.quantity.central)}</span> a year.
+              </p>
+              <div className="citation-actions">
+                <button type="button" className="text-button" onClick={() => setBrowsing(true)}>
+                  Choose another figure
+                </button>
+                <button type="button" className="text-button" onClick={() => choose('own')}>
+                  Adjust it as my own figure
+                </button>
+              </div>
             </div>
+          ) : (
+            <FigureFinder outcome={o.outcome} selectedId={o.proxy?.libraryId} onPick={pick} />
           )}
         </div>
       )}

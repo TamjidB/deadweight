@@ -18,11 +18,22 @@ export const rates = ratesFile;
 export const defaultDiscountRate: Range = ratesFile.default;
 export const referenceRate = ratesFile.rates.find((r) => r.id === ratesFile.reference)?.rate ?? 0.07;
 
+/** How a published figure turns into a value for one outcome: an hourly wage into a yearly income gain, a market rent into rent saved. */
+export type Derive = 'hourly-wage' | 'monthly-rent';
+
 export interface LibraryProxy extends Proxy {
   id: string;
   period?: string;
+  /** Key into figureAreas. */
+  area: string;
+  /** What "How many experience it each year?" should count to match this figure. */
+  counts: string;
+  /** Outcomes this figure fits, in plain words: used for search and suggestions. */
+  fits: string[];
+  derive?: Derive;
 }
 export const proxyLibrary: LibraryProxy[] = proxiesFile.proxies.map(({ statcan: _statcan, ...p }) => p as LibraryProxy);
+export const figureAreas: Record<string, string> = proxiesFile.meta.areas;
 
 export const qolDomains = qolFile.domains as { id: QolDomain; label: string }[];
 export const qolMeta = qolFile.meta;

@@ -24,7 +24,7 @@ The product is also the author's open-source portfolio piece, shown publicly on 
 
 - **Makes over-claiming hard.** Every adjustment must be answered; 0% is treated as a claim that needs a reason. Most SROI calculators let deadweight sit at zero; this one is named after it.
 - **The result is a range, not a number.** Estimates carry uncertainty, so the ratio is shown with conservative and optimistic ends, what moves it most, and each assumption's breakeven.
-- **Canadian public sources, cited.** Proxies from Statistics Canada, converted to one price year with the CPI; discount rates from the Treasury Board CBA Guide (3% social, shown at the 7% central rate too).
+- **Canadian public sources, cited.** Proxies from Statistics Canada and other Canadian public bodies, converted to one price year with the CPI; discount rates from the Treasury Board CBA Guide (3% social, shown at the 7% central rate too).
 - **Runs entirely in the browser.** Nothing is uploaded; work is saved to a file.
 
 ## Operating Context
@@ -38,7 +38,7 @@ The product is also the author's open-source portfolio piece, shown publicly on 
 
 Built today (engine, tested): impact map; four adjustments; CPI conversion; scenarios (conservative, central, optimistic); one-at-a-time sensitivity (tornado); breakeven per assumption; honesty checks (claims, warnings, notes); project file validation; impact map CSV.
 
-Starter proxies: federal and provincial custody cost per day, median and average hourly wage, value of a statistical life. Wellbeing outcomes are reported, not valued: Canada has no official WELLBY-equivalent value.
+Figure library: 25 cited Canadian figures across justice, health, housing, work and income, education, and life and safety, searchable in step 3 with suggestions matched to the outcome's words. Wellbeing outcomes are reported, not valued: Canada has no official WELLBY-equivalent value.
 
 Constraints:
 - Static single-page app (React 19, Vite). No backend, no analytics, no third-party requests at runtime. Fonts self-hosted or system.

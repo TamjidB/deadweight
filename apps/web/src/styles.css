@@ -1197,6 +1197,118 @@ details[open] > summary > .chevron {
   font-size: var(--step--1);
 }
 
+.citation-name {
+  font-weight: 700;
+}
+
+.count-check {
+  color: var(--ink-2);
+  font-size: var(--step--1);
+}
+
+.citation-actions,
+.fit-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--s-md);
+}
+
+/* Published figures: search, suggestions and the full list */
+
+.finder {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-sm);
+}
+
+.finder-status,
+.finder-more {
+  margin: 0;
+  color: var(--muted);
+  font-size: var(--step--1);
+}
+
+.figure-group {
+  margin: var(--s-sm) 0 var(--s-2xs);
+  color: var(--ink-2);
+  font-size: var(--step--1);
+  font-weight: 700;
+}
+
+.figure-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid var(--rule-soft);
+}
+
+.figure-list li {
+  border-bottom: 1px solid var(--rule-soft);
+}
+
+.figure-option {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  width: 100%;
+  padding: 10px var(--s-sm);
+  color: var(--ink);
+  font: inherit;
+  text-align: left;
+  background: none;
+  border: 0;
+  border-radius: 0;
+  cursor: pointer;
+}
+
+.figure-option:hover {
+  background: var(--paper-2);
+}
+
+.figure-option[aria-pressed='true'] {
+  background: var(--paper-2);
+  box-shadow: inset 3px 0 0 var(--ink);
+}
+
+.figure-option:focus-visible {
+  outline: 2.5px solid var(--ink);
+  outline-offset: -2.5px;
+}
+
+.figure-option-name {
+  font-size: 0.9375rem;
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+.figure-option-meta {
+  color: var(--ink-2);
+  font-size: var(--step--1);
+}
+
+/* Fitting a wage or a rent to the program */
+
+.fit {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-md);
+  padding: var(--s-md);
+  background: var(--white);
+  border: var(--line) solid var(--ink);
+  border-radius: var(--radius);
+}
+
+.fit-lead,
+.fit-sum {
+  margin: 0;
+  font-size: 0.9375rem;
+}
+
+.fit-hint {
+  margin: var(--s-xs) 0 0;
+}
+
 .more summary {
   display: inline-flex;
   align-items: center;

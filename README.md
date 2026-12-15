@@ -24,7 +24,7 @@ Deadweight is an open-source social return on investment (SROI) calculator built
 |---|---|
 | Price-year conversion | Statistics Canada, Consumer Price Index, Table 18-10-0005-01 |
 | Discount rate | Treasury Board of Canada Secretariat, *Cost-Benefit Analysis Guide*: 7% central real rate, about 3% social rate. Default range 2.6% to 7%, centred on 3%, and the result is always shown at 7% too. |
-| Starter proxies | Statistics Canada custody costs (Table 35-10-0013-01) and wages (Table 14-10-0064-01); the Treasury Board's value of a statistical life |
+| Figure library | 25 figures: Statistics Canada custody costs, wages by occupation and CMHC rents; CIHI emergency department costs; Toronto shelter costs; Maytree's welfare incomes; Census earnings by education; a Saskatoon police dispatch cost; the Treasury Board's value of a statistical life |
 | Outcome tags | The federal *Quality of Life Framework for Canada* |
 
 Statistics Canada data is used under the Statistics Canada Open Licence. Details and caveats are in [data/README.md](data/README.md).
@@ -35,7 +35,7 @@ The app walks through a logic model in five steps. A strip of five boxes along t
 
 1. **What goes in.** Name the program and list what it uses: money, plus donated time, goods or space at what they would cost to buy.
 2. **Who changes.** The groups whose lives change, and how you found out.
-3. **What changes.** For each group, the change in their words, how many a year and for how long, and what a year of it is worth: a cited Canadian figure, your own with its source, or no dollar value at all.
+3. **What changes.** For each group, the change in their words, how many a year and for how long, and what a year of it is worth: a cited Canadian figure, your own with its source, or no dollar value at all. Search the 25 figures in the library, or take a suggestion matched to the outcome you wrote. A wage or a rent opens a short helper that turns it into a yearly value for your program.
 4. **What would have happened anyway.** Four plain questions per outcome (deadweight, displacement, attribution and drop-off), answered with quick picks. A 0% answer asks you to say why.
 5. **What it adds up to.** One sentence with the ratio and its range, a chart from everything that changed to what the program caused, and a short "Check these first" list that links back to the questions behind it. The scenarios, sensitivity chart and breakeven table sit under **Show the working**.
 
@@ -84,7 +84,7 @@ npm run data:fetch
 | [`packages/engine`](packages/engine) | Pure TypeScript, zero dependencies: present value, scenarios, sensitivity, breakeven, honesty checks, validation, CSV |
 | [`packages/ingest`](packages/ingest) | Fetches Statistics Canada tables through the Web Data Service into `data/` |
 | [`apps/web`](apps/web) | React + Vite single-page app. Static, no backend, no analytics |
-| [`data`](data) | CPI, starter proxies, discount rates, Quality of Life domains and the example project |
+| [`data`](data) | CPI, the figure library, discount rates, Quality of Life domains and the example project |
 
 The method, scope and roadmap are in **[docs/SPEC.md](docs/SPEC.md)**.
 
@@ -93,7 +93,7 @@ The method, scope and roadmap are in **[docs/SPEC.md](docs/SPEC.md)**.
 - [ ] Printable report
 - [ ] Export to the Common Impact Data Standard
 - [ ] Design pass
-- [ ] More starter proxies (CMHC affordable housing, CIHI hospital costs), after licence checks
+- [ ] More library figures (CIHI hospital stays, other provinces' welfare incomes), after licence checks
 - [ ] French interface
 
 ## License
