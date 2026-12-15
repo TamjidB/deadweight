@@ -32,6 +32,8 @@ npm run data:fetch
 
 The script requests each series from Statistics Canada's Web Data Service, matches results by table and coordinate (the service does not keep request order), and checks that the CPI is still based on 2002=100. A file is only rewritten when something other than its retrieval time changed.
 
+A GitHub Actions workflow (`.github/workflows/refresh-data.yml`) runs the same script on the 20th of each month, then the tests. If any file changed, it opens a pull request so a person reviews the new figures before they ship. It can also be run by hand from the Actions tab.
+
 ## Discount rates
 
 From the Treasury Board's Guide, listed as updated January 2025 on the Cabinet Directive on Regulation GCwiki page:

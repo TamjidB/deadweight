@@ -71,7 +71,7 @@ npm run typecheck
 npm run build
 ```
 
-Refresh the Statistics Canada data:
+Refresh the Statistics Canada data (a workflow also does this monthly and opens a pull request when anything changes):
 
 ```bash
 npm run data:fetch
