@@ -1,0 +1,28 @@
+{
+  "name": "deadweight",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Open-source social return on investment calculator built on Canadian public sources, designed to make over-claiming hard.",
+  "license": "MIT",
+  "type": "module",
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "dev": "npm run dev --workspace @deadweight/web --",
+    "build": "npm run build --workspace @deadweight/web",
+    "preview": "npm run preview --workspace @deadweight/web --",
+    "test": "npm run test --workspaces --if-present",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "data:fetch": "npm run fetch --workspace @deadweight/ingest"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.6",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.1"
+  }
+}

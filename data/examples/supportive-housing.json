@@ -1,0 +1,266 @@
+{
+  "schema": 1,
+  "title": "Harbourside Tenant Support Program",
+  "organization": "Example Housing Co-operative (fictional)",
+  "type": "forecast",
+  "description": "A fictional example. Two support workers help 40 tenants in supportive housing keep their homes, find work and stay out of custody, over one year. The organization, quantities and adjustments are illustrative. The Statistics Canada proxies are real.",
+  "priceYear": 2025,
+  "discountRate": {
+    "low": 0.026,
+    "central": 0.03,
+    "high": 0.07
+  },
+  "stakeholders": [
+    {
+      "id": "tenants",
+      "name": "Tenants",
+      "involvement": "Two focus groups and exit interviews decided which changes to measure (fictional)."
+    },
+    {
+      "id": "province",
+      "name": "Provincial government",
+      "involvement": ""
+    }
+  ],
+  "inputs": [
+    {
+      "id": "grant",
+      "description": "Grant from a community foundation (fictional)",
+      "amount": 160000,
+      "inKind": false
+    },
+    {
+      "id": "volunteers",
+      "description": "Volunteer time: 1,500 hours",
+      "amount": 54600,
+      "inKind": true,
+      "note": "1,500 hours valued at Statistics Canada's average hourly wage for 2025 ($36.40, Table 14-10-0064-01)."
+    }
+  ],
+  "outcomes": [
+    {
+      "id": "settled",
+      "stakeholderId": "tenants",
+      "outcome": "Feel safe and settled at home",
+      "indicator": "Share of tenants who say they feel safe at home, from the tenant survey",
+      "quantity": {
+        "low": 21,
+        "central": 26,
+        "high": 31
+      },
+      "duration": {
+        "low": 1,
+        "central": 1,
+        "high": 2
+      },
+      "proxy": null,
+      "deadweight": {
+        "low": 0.2,
+        "central": 0.3,
+        "high": 0.4
+      },
+      "displacement": {
+        "low": 0,
+        "central": 0,
+        "high": 0
+      },
+      "attribution": {
+        "low": 0.1,
+        "central": 0.2,
+        "high": 0.3
+      },
+      "dropOff": {
+        "low": 0.2,
+        "central": 0.3,
+        "high": 0.4
+      },
+      "rationale": {
+        "displacement": "Feeling safe at home does not take that feeling away from anyone else."
+      },
+      "qolDomain": "society"
+    },
+    {
+      "id": "work",
+      "stakeholderId": "tenants",
+      "outcome": "Earn income from paid work",
+      "indicator": "Tenants in paid work for at least three months, from case records",
+      "indicatorSource": "Program case records",
+      "quantity": {
+        "low": 3,
+        "central": 6,
+        "high": 9
+      },
+      "duration": {
+        "low": 1,
+        "central": 2,
+        "high": 3
+      },
+      "proxy": {
+        "description": "Net income gain per person per year: 15 hours a week at the median hourly wage, less half for lost income support and taxes",
+        "unit": "per person per year",
+        "value": {
+          "low": 9600,
+          "central": 12000,
+          "high": 14400
+        },
+        "priceYear": 2025,
+        "source": {
+          "title": "Employee wages by industry, annual (median hourly wage, $30.77)",
+          "publisher": "Statistics Canada",
+          "table": "14-10-0064-01",
+          "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1410006401",
+          "licence": "Statistics Canada Open Licence"
+        },
+        "caveat": "Derived for this example: $30.77 × 15 hours × 52 weeks, halved. The 50% net-of-support share is illustrative."
+      },
+      "deadweight": {
+        "low": 0.2,
+        "central": 0.3,
+        "high": 0.4
+      },
+      "displacement": {
+        "low": 0,
+        "central": 0.05,
+        "high": 0.15
+      },
+      "attribution": {
+        "low": 0.2,
+        "central": 0.3,
+        "high": 0.4
+      },
+      "dropOff": {
+        "low": 0.2,
+        "central": 0.3,
+        "high": 0.4
+      },
+      "rationale": {
+        "deadweight": "Some tenants would have found work anyway (illustrative).",
+        "displacement": "Entry-level jobs in a tight local market: a small share may have gone to someone else.",
+        "attribution": "A partner employment service supports most of these tenants.",
+        "dropOff": "Not every job lasts into a second year."
+      },
+      "qolDomain": "prosperity"
+    },
+    {
+      "id": "custody",
+      "stakeholderId": "province",
+      "outcome": "Fewer days in provincial custody",
+      "indicator": "Custody days among tenants compared with the year before they moved in",
+      "indicatorSource": "Tenant self-report, checked against case records",
+      "quantity": {
+        "low": 450,
+        "central": 900,
+        "high": 1350
+      },
+      "duration": {
+        "low": 1,
+        "central": 2,
+        "high": 3
+      },
+      "proxy": {
+        "libraryId": "custody-provincial-day",
+        "description": "Provincial and territorial custody: average cost per inmate-day",
+        "unit": "per inmate-day",
+        "value": {
+          "low": 160,
+          "central": 319,
+          "high": 319
+        },
+        "priceYear": 2023,
+        "source": {
+          "title": "Operating expenditures for adult correctional services",
+          "publisher": "Statistics Canada",
+          "table": "35-10-0013-01",
+          "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3510001301",
+          "licence": "Statistics Canada Open Licence"
+        },
+        "caveat": "This is an average based on institutional operating costs. A day out of custody does not save the full average unless capacity actually changes, so the real saving is usually lower. The low end here assumes half."
+      },
+      "deadweight": {
+        "low": 0.3,
+        "central": 0.4,
+        "high": 0.5
+      },
+      "displacement": {
+        "low": 0,
+        "central": 0,
+        "high": 0
+      },
+      "attribution": {
+        "low": 0.2,
+        "central": 0.3,
+        "high": 0.4
+      },
+      "dropOff": {
+        "low": 0.2,
+        "central": 0.3,
+        "high": 0.4
+      },
+      "rationale": {
+        "deadweight": "Custody days fall for some people after a first year of housing regardless of support (illustrative).",
+        "displacement": "Avoided custody days are not shifted to other people.",
+        "attribution": "Probation officers and addiction services also contribute.",
+        "dropOff": "The effect fades as tenants move on."
+      },
+      "qolDomain": "society"
+    },
+    {
+      "id": "emergency",
+      "stakeholderId": "province",
+      "outcome": "Fewer emergency department visits",
+      "indicator": "Emergency visits among tenants compared with the year before they moved in",
+      "indicatorSource": "Tenant self-report",
+      "quantity": {
+        "low": 40,
+        "central": 80,
+        "high": 120
+      },
+      "duration": {
+        "low": 1,
+        "central": 2,
+        "high": 3
+      },
+      "proxy": {
+        "description": "Cost of an emergency department visit (placeholder)",
+        "unit": "per visit",
+        "value": {
+          "low": 250,
+          "central": 500,
+          "high": 750
+        },
+        "priceYear": 2025,
+        "source": {
+          "title": ""
+        },
+        "caveat": "Placeholder value for the example. Replace it with a cited figure before using this outcome."
+      },
+      "deadweight": {
+        "low": 0.15,
+        "central": 0.25,
+        "high": 0.35
+      },
+      "displacement": {
+        "low": 0,
+        "central": 0,
+        "high": 0
+      },
+      "attribution": {
+        "low": 0.1,
+        "central": 0.2,
+        "high": 0.3
+      },
+      "dropOff": {
+        "low": 0.2,
+        "central": 0.3,
+        "high": 0.4
+      },
+      "rationale": {
+        "deadweight": "Some visits would have fallen anyway as people settle (illustrative).",
+        "displacement": "Fewer visits by tenants do not create visits by others.",
+        "attribution": "A visiting nurse program serves the same building.",
+        "dropOff": "The effect fades as tenants move on."
+      },
+      "qolDomain": "health"
+    }
+  ]
+}

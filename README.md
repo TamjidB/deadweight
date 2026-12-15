@@ -1,0 +1,101 @@
+# Deadweight
+
+**Social return on investment, with the working shown.**
+
+*Deadweight* is SROI's term for the share of an outcome that would have happened anyway. It's the adjustment calculators most often let you leave at zero. This one doesn't.
+
+Deadweight is an open-source social return on investment (SROI) calculator built on Canadian public sources and designed to make over-claiming hard. It runs entirely in your browser: nothing you enter is uploaded or stored.
+
+**Try it:** https://tamjidb.github.io/deadweight/ (or jump straight to [the example's result](https://tamjidb.github.io/deadweight/#example/result))
+
+## Why
+
+"Every $1 invested returns $7" is easy to produce and hard to check. An SROI ratio rests on a handful of judgments (how much would have happened anyway, how much is due to others, how fast the effect fades) that most calculators let you skip or leave at zero. Social Value International's principles say *Do not over-claim*. This tool builds that into the arithmetic:
+
+- **Every adjustment is required.** Deadweight, displacement, attribution and drop-off are on every outcome. A 0% is allowed, but it is a claim, so the tool asks you to explain it.
+- **Every estimate is a range,** so the result is a range: a central ratio, a conservative one and an optimistic one.
+- **It shows what moves the ratio most** (a tornado chart) and **how wrong each assumption would have to be before the program returns only what it costs** (breakeven).
+- **Every proxy cites its source** and is converted to one price year with Statistics Canada's Consumer Price Index.
+- **Outcomes without a defensible dollar value are reported, not valued.** Canada has no official price for wellbeing, so the tool doesn't borrow the UK's.
+
+## Canadian sources
+
+| What | Source |
+|---|---|
+| Price-year conversion | Statistics Canada, Consumer Price Index, Table 18-10-0005-01 |
+| Discount rate | Treasury Board of Canada Secretariat, *Cost-Benefit Analysis Guide*: 7% central real rate, about 3% social rate. Default range 2.6% to 7%, centred on 3%, and the result is always shown at 7% too. |
+| Starter proxies | Statistics Canada custody costs (Table 35-10-0013-01) and wages (Table 14-10-0064-01); the Treasury Board's value of a statistical life |
+| Outcome tags | The federal *Quality of Life Framework for Canada* |
+
+Statistics Canada data is used under the Statistics Canada Open Licence. Details and caveats are in [data/README.md](data/README.md).
+
+## How to use it
+
+The app walks through a logic model in five steps. A strip of five boxes along the top shows each step's figure as you answer, and is how you move between them.
+
+1. **What goes in.** Name the program and list what it uses: money, plus donated time, goods or space at what they would cost to buy.
+2. **Who changes.** The groups whose lives change, and how you found out.
+3. **What changes.** For each group, the change in their words, how many a year and for how long, and what a year of it is worth: a cited Canadian figure, your own with its source, or no dollar value at all.
+4. **What would have happened anyway.** Four plain questions per outcome (deadweight, displacement, attribution and drop-off), answered with quick picks. A 0% answer asks you to say why.
+5. **What it adds up to.** One sentence with the ratio and its range, a chart from everything that changed to what the program caused, and a short "Check these first" list that links back to the questions behind it. The scenarios, sensitivity chart and breakeven table sit under **Show the working**.
+
+Each estimate is one number plus **how sure you are** (sure, fairly sure, rough guess), which sets the range it is tested across. You can set an exact range instead. The discount rate and price year live in **Settings**. Click **Try the example** to open a fictional supportive housing program, **Save** to keep a project file, and **Impact map (CSV)** to share the result.
+
+The example's central ratio is about 1.39 : 1, but 69% of its value rests on avoided custody days valued at the *average* cost per day. The breakeven table shows that if the real saving is under about $196 a day, the program returns less than it costs. That is the kind of thing this tool is built to surface.
+
+SROI ratios are not comparable across organizations. This is not financial or legal advice.
+
+## Quick start
+
+Requires Node 22.18+ (`.nvmrc` pins 24).
+
+```bash
+npm install
+```
+
+```bash
+npm run dev
+```
+
+Other commands:
+
+```bash
+npm test
+```
+
+```bash
+npm run typecheck
+```
+
+```bash
+npm run build
+```
+
+Refresh the Statistics Canada data:
+
+```bash
+npm run data:fetch
+```
+
+## How it works
+
+| Piece | What it does |
+|---|---|
+| [`packages/engine`](packages/engine) | Pure TypeScript, zero dependencies: present value, scenarios, sensitivity, breakeven, honesty checks, validation, CSV |
+| [`packages/ingest`](packages/ingest) | Fetches Statistics Canada tables through the Web Data Service into `data/` |
+| [`apps/web`](apps/web) | React + Vite single-page app. Static, no backend, no analytics |
+| [`data`](data) | CPI, starter proxies, discount rates, Quality of Life domains and the example project |
+
+The method, scope and roadmap are in **[docs/SPEC.md](docs/SPEC.md)**.
+
+## Roadmap
+
+- [ ] Printable report
+- [ ] Export to the Common Impact Data Standard
+- [ ] Design pass
+- [ ] More starter proxies (CMHC affordable housing, CIHI hospital costs), after licence checks
+- [ ] French interface
+
+## License
+
+Code: [MIT](LICENSE). Statistics Canada data: Statistics Canada Open Licence.

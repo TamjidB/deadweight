@@ -1,0 +1,341 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-15T14:57:13+00:00",
+  "title": "Design System: Deadweight",
+  "extensions": {
+    "colorMeta": {
+      "graphite-ink": {
+        "role": "primary",
+        "displayName": "Graphite Ink",
+        "canonical": "oklch(24% 0.01 265)",
+        "tonalRamp": [
+          "oklch(15% 0.01 265)",
+          "oklch(26% 0.01 265)",
+          "oklch(38% 0.01 265)",
+          "oklch(49% 0.01 265)",
+          "oklch(61% 0.01 265)",
+          "oklch(72% 0.01 265)",
+          "oklch(84% 0.01 265)",
+          "oklch(95% 0.01 265)"
+        ]
+      },
+      "highlighter": {
+        "role": "secondary",
+        "displayName": "Highlighter",
+        "canonical": "oklch(91.5% 0.145 102)",
+        "tonalRamp": [
+          "oklch(15% 0.145 102)",
+          "oklch(26% 0.145 102)",
+          "oklch(38% 0.145 102)",
+          "oklch(49% 0.145 102)",
+          "oklch(61% 0.145 102)",
+          "oklch(72% 0.145 102)",
+          "oklch(84% 0.145 102)",
+          "oklch(95% 0.145 102)"
+        ]
+      },
+      "red-pen": {
+        "role": "tertiary",
+        "displayName": "Red Pen",
+        "canonical": "oklch(49% 0.17 27)",
+        "tonalRamp": [
+          "oklch(15% 0.17 27)",
+          "oklch(26% 0.17 27)",
+          "oklch(38% 0.17 27)",
+          "oklch(49% 0.17 27)",
+          "oklch(61% 0.17 27)",
+          "oklch(72% 0.17 27)",
+          "oklch(84% 0.17 27)",
+          "oklch(95% 0.17 27)"
+        ]
+      },
+      "graphite-soft": {
+        "role": "neutral",
+        "displayName": "Graphite Soft",
+        "canonical": "oklch(38% 0.01 265)",
+        "tonalRamp": [
+          "oklch(15% 0.01 265)",
+          "oklch(26% 0.01 265)",
+          "oklch(38% 0.01 265)",
+          "oklch(49% 0.01 265)",
+          "oklch(61% 0.01 265)",
+          "oklch(72% 0.01 265)",
+          "oklch(84% 0.01 265)",
+          "oklch(95% 0.01 265)"
+        ]
+      },
+      "pencil-grey": {
+        "role": "neutral",
+        "displayName": "Pencil Grey",
+        "canonical": "oklch(47% 0.01 265)",
+        "tonalRamp": [
+          "oklch(15% 0.01 265)",
+          "oklch(26% 0.01 265)",
+          "oklch(38% 0.01 265)",
+          "oklch(49% 0.01 265)",
+          "oklch(61% 0.01 265)",
+          "oklch(72% 0.01 265)",
+          "oklch(84% 0.01 265)",
+          "oklch(95% 0.01 265)"
+        ]
+      },
+      "connector-grey": {
+        "role": "neutral",
+        "displayName": "Connector Grey",
+        "canonical": "oklch(63% 0.01 265)",
+        "tonalRamp": [
+          "oklch(15% 0.01 265)",
+          "oklch(26% 0.01 265)",
+          "oklch(38% 0.01 265)",
+          "oklch(49% 0.01 265)",
+          "oklch(61% 0.01 265)",
+          "oklch(72% 0.01 265)",
+          "oklch(84% 0.01 265)",
+          "oklch(95% 0.01 265)"
+        ]
+      },
+      "hairline-rule": {
+        "role": "neutral",
+        "displayName": "Hairline Rule",
+        "canonical": "oklch(87% 0.005 265)",
+        "tonalRamp": [
+          "oklch(15% 0.005 265)",
+          "oklch(26% 0.005 265)",
+          "oklch(38% 0.005 265)",
+          "oklch(49% 0.005 265)",
+          "oklch(61% 0.005 265)",
+          "oklch(72% 0.005 265)",
+          "oklch(84% 0.005 265)",
+          "oklch(95% 0.005 265)"
+        ]
+      },
+      "worksheet-paper": {
+        "role": "neutral",
+        "displayName": "Worksheet Paper",
+        "canonical": "oklch(98.6% 0.002 95)",
+        "tonalRamp": [
+          "oklch(15% 0.002 95)",
+          "oklch(26% 0.002 95)",
+          "oklch(38% 0.002 95)",
+          "oklch(49% 0.002 95)",
+          "oklch(61% 0.002 95)",
+          "oklch(72% 0.002 95)",
+          "oklch(84% 0.002 95)",
+          "oklch(95% 0.002 95)"
+        ]
+      },
+      "paper-shade": {
+        "role": "neutral",
+        "displayName": "Paper Shade",
+        "canonical": "oklch(95.8% 0.003 95)",
+        "tonalRamp": [
+          "oklch(15% 0.003 95)",
+          "oklch(26% 0.003 95)",
+          "oklch(38% 0.003 95)",
+          "oklch(49% 0.003 95)",
+          "oklch(61% 0.003 95)",
+          "oklch(72% 0.003 95)",
+          "oklch(84% 0.003 95)",
+          "oklch(95% 0.003 95)"
+        ]
+      },
+      "box-white": {
+        "role": "neutral",
+        "displayName": "Box White",
+        "canonical": "oklch(100% 0 0)",
+        "tonalRamp": [
+          "oklch(15% 0 0)",
+          "oklch(26% 0 0)",
+          "oklch(38% 0 0)",
+          "oklch(49% 0 0)",
+          "oklch(61% 0 0)",
+          "oklch(72% 0 0)",
+          "oklch(84% 0 0)",
+          "oklch(95% 0 0)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "The intro headline only."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "The result sentence; the project title at a slightly smaller clamp."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Step headings, after a circled step number."
+      },
+      "question": {
+        "displayName": "Question",
+        "purpose": "Question labels and outcome names in summary rows."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Hints, answers and prose."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Field labels, table heads, footnotes. Sentence case, untracked."
+      },
+      "figure": {
+        "displayName": "Figure",
+        "purpose": "Live strip figures; all numerals elsewhere use Mono at the surrounding size."
+      }
+    },
+    "shadows": [],
+    "motion": [
+      {
+        "name": "ease-out",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "The one easing curve, for every transition and the highlighter sweep."
+      },
+      {
+        "name": "highlighter-sweep",
+        "value": "1.6s ease-out: scaleX 0 to 1 by 22%, hold, fade out by 100%",
+        "purpose": "Marks a strip figure whose value an answer just changed. Disabled under prefers-reduced-motion."
+      },
+      {
+        "name": "chevron-turn",
+        "value": "transform 0.25s ease-out",
+        "purpose": "Disclosure chevrons on outcome rows and Show the working."
+      },
+      {
+        "name": "bar-resize",
+        "value": "width and left 0.5s ease-out",
+        "purpose": "Chart bars follow changed answers."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "strip-tight",
+        "value": "1060px"
+      },
+      {
+        "name": "single-column-notes",
+        "value": "900px"
+      },
+      {
+        "name": "phone",
+        "value": "760px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The main action of an area: Try the example, Save, Copy this summary, Next.",
+      "html": "<button class=\"ds-btn-primary\">Copy this summary</button>",
+      "css": ".ds-btn-primary { display: inline-flex; align-items: center; min-height: 42px; padding: 0 16px; font: 700 0.9375rem/1.2 'Atkinson Hyperlegible Next', ui-sans-serif, system-ui, sans-serif; color: var(--paper, oklch(98.6% 0.002 95)); background: var(--ink, oklch(24% 0.01 265)); border: 1.5px solid var(--ink, oklch(24% 0.01 265)); border-radius: 2px; cursor: pointer; } .ds-btn-primary:hover { background: var(--ink-2, oklch(38% 0.01 265)); border-color: var(--ink-2, oklch(38% 0.01 265)); } .ds-btn-primary:focus-visible { outline: 2.5px solid var(--ink, oklch(24% 0.01 265)); outline-offset: 2px; }"
+    },
+    {
+      "name": "Secondary Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Every other action: Save project file, Impact map (CSV), Previous step.",
+      "html": "<button class=\"ds-btn\">Save project file</button>",
+      "css": ".ds-btn { display: inline-flex; align-items: center; min-height: 42px; padding: 0 16px; font: 700 0.9375rem/1.2 'Atkinson Hyperlegible Next', ui-sans-serif, system-ui, sans-serif; color: var(--ink, oklch(24% 0.01 265)); background: var(--white, oklch(100% 0 0)); border: 1.5px solid var(--ink, oklch(24% 0.01 265)); border-radius: 2px; cursor: pointer; } .ds-btn:hover { background: var(--paper-2, oklch(95.8% 0.003 95)); } .ds-btn:focus-visible { outline: 2.5px solid var(--ink, oklch(24% 0.01 265)); outline-offset: 2px; }"
+    },
+    {
+      "name": "Number Input",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "A ruled answer box; numbers are set in Mono with a prefix or suffix.",
+      "html": "<span class=\"ds-number\"><span class=\"ds-affix\">$</span><input class=\"ds-input\" value=\"12,000\" aria-label=\"Value\"></span>",
+      "css": ".ds-number { position: relative; display: inline-flex; align-items: center; } .ds-affix { position: absolute; left: 12px; font-family: 'Atkinson Hyperlegible Mono', ui-monospace, Menlo, monospace; color: var(--ink-2, oklch(38% 0.01 265)); pointer-events: none; } .ds-input { width: 9.5rem; height: 42px; padding: 0 12px 0 26px; font: 400 1rem 'Atkinson Hyperlegible Mono', ui-monospace, Menlo, monospace; font-variant-numeric: tabular-nums; color: var(--ink, oklch(24% 0.01 265)); background: var(--white, oklch(100% 0 0)); border: 1.5px solid var(--ink, oklch(24% 0.01 265)); border-radius: 2px; } .ds-input:focus-visible { outline: 2.5px solid var(--ink, oklch(24% 0.01 265)); outline-offset: 2px; }"
+    },
+    {
+      "name": "Quick Picks",
+      "kind": "chip",
+      "refersTo": "pick",
+      "description": "Common answers as ruled chips; the chosen one fills with graphite.",
+      "html": "<div class=\"ds-picks\"><button class=\"ds-pick\">0%</button><button class=\"ds-pick\">10%</button><button class=\"ds-pick is-on\" aria-pressed=\"true\">30%</button><button class=\"ds-pick\">50%</button><button class=\"ds-pick ds-pick-word\">Other</button></div>",
+      "css": ".ds-picks { display: flex; flex-wrap: wrap; gap: 6px; } .ds-pick { min-width: 3.75rem; padding: 9px 14px; font: 400 0.9375rem/1.3 'Atkinson Hyperlegible Mono', ui-monospace, Menlo, monospace; color: var(--ink, oklch(24% 0.01 265)); background: var(--white, oklch(100% 0 0)); border: 1.5px solid var(--ink, oklch(24% 0.01 265)); border-radius: 2px; cursor: pointer; } .ds-pick-word { font-family: 'Atkinson Hyperlegible Next', ui-sans-serif, system-ui, sans-serif; } .ds-pick:hover { background: var(--paper-2, oklch(95.8% 0.003 95)); } .ds-pick.is-on { background: var(--ink, oklch(24% 0.01 265)); color: var(--paper, oklch(98.6% 0.002 95)); } .ds-pick:focus-visible { outline: 2.5px solid var(--ink, oklch(24% 0.01 265)); outline-offset: 2px; }"
+    },
+    {
+      "name": "Strip Box",
+      "kind": "custom",
+      "refersTo": "strip-box",
+      "description": "One column of the logic model strip: circled number and name, a live Mono figure, a sub-line. The active step fills its head with graphite.",
+      "html": "<button class=\"ds-box is-active\"><span class=\"ds-box-head\"><span class=\"ds-box-n\">5</span>What it adds up to</span><span class=\"ds-box-figure\">1.39 : 1</span><span class=\"ds-box-sub\">Range 0.16 to 4.38</span></button>",
+      "css": ".ds-box { display: flex; flex-direction: column; width: 220px; padding: 0 0 14px; text-align: left; font-family: 'Atkinson Hyperlegible Next', ui-sans-serif, system-ui, sans-serif; color: var(--ink, oklch(24% 0.01 265)); background: var(--white, oklch(100% 0 0)); border: 1.5px solid var(--ink, oklch(24% 0.01 265)); border-radius: 2px; cursor: pointer; } .ds-box:hover { background: var(--paper-2, oklch(95.8% 0.003 95)); } .ds-box:focus-visible { outline: 2.5px solid var(--ink, oklch(24% 0.01 265)); outline-offset: 2px; } .ds-box-head { display: flex; align-items: center; gap: 8px; min-height: 56px; padding: 8px 12px; font-weight: 700; font-size: 0.875rem; border-bottom: 1.5px solid var(--ink, oklch(24% 0.01 265)); } .ds-box.is-active .ds-box-head { background: var(--ink, oklch(24% 0.01 265)); color: var(--paper, oklch(98.6% 0.002 95)); } .ds-box-n { display: inline-grid; place-items: center; width: 24px; height: 24px; border: 1.5px solid currentColor; border-radius: 50%; font: 700 0.75rem 'Atkinson Hyperlegible Mono', ui-monospace, Menlo, monospace; } .ds-box-figure { margin: 12px 12px 2px; font: 700 1.375rem/1.2 'Atkinson Hyperlegible Mono', ui-monospace, Menlo, monospace; font-variant-numeric: tabular-nums; } .ds-box-sub { padding: 0 12px; font-size: 0.8125rem; color: var(--muted, oklch(47% 0.01 265)); }"
+    },
+    {
+      "name": "Highlighter Mark",
+      "kind": "custom",
+      "refersTo": "highlight-mark",
+      "description": "The read-this-first mark, as on the result sentence figure.",
+      "html": "<p class=\"ds-sentence\">For every $1 put in, the program is forecast to create about <mark class=\"ds-mark\">$1.39</mark> in social value.</p>",
+      "css": ".ds-sentence { max-width: 32ch; font: 700 1.75rem/1.22 'Atkinson Hyperlegible Next', ui-sans-serif, system-ui, sans-serif; letter-spacing: -0.02em; color: var(--ink, oklch(24% 0.01 265)); } .ds-mark { font-family: 'Atkinson Hyperlegible Mono', ui-monospace, Menlo, monospace; color: var(--ink, oklch(24% 0.01 265)); background: linear-gradient(transparent 8%, var(--hl, oklch(91.5% 0.145 102)) 8%, var(--hl, oklch(91.5% 0.145 102)) 92%, transparent 92%); padding: 0 0.2em; }"
+    },
+    {
+      "name": "Check Item",
+      "kind": "custom",
+      "refersTo": "tag-problem",
+      "description": "A numbered first check. Problems take the red pen on title and tag; everything else stays graphite.",
+      "html": "<div class=\"ds-check\"><span class=\"ds-check-n\">1</span><div><p class=\"ds-check-title\"><strong>O4 Fewer emergency department visits</strong> <span class=\"ds-tag\">To fix</span></p><p class=\"ds-check-text\">The financial proxy has no source.</p></div></div>",
+      "css": ".ds-check { display: grid; grid-template-columns: 44px 1fr; padding: 16px 0; font-family: 'Atkinson Hyperlegible Next', ui-sans-serif, system-ui, sans-serif; border-bottom: 1px solid var(--rule-soft, oklch(87% 0.005 265)); } .ds-check-n { display: grid; place-items: center; width: 28px; height: 28px; background: var(--hl, oklch(91.5% 0.145 102)); border-radius: 50%; font: 700 0.875rem 'Atkinson Hyperlegible Mono', ui-monospace, Menlo, monospace; } .ds-check-title { margin: 0; color: var(--pen, oklch(49% 0.17 27)); } .ds-tag { display: inline-block; margin-left: 4px; padding: 0 6px; font-size: 0.8125rem; color: var(--pen, oklch(49% 0.17 27)); border: 1px solid var(--pen, oklch(49% 0.17 27)); border-radius: 2px; } .ds-check-text { margin: 4px 0 0; color: var(--ink-2, oklch(38% 0.01 265)); }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Logic Model Worksheet",
+    "overview": "Deadweight looks like a photocopied worksheet that a careful evaluator has filled in: near-white stock, graphite ink, ruled boxes joined by arrows, numbered column heads. The logic model (what goes in, who changes, what changes, what would have happened anyway, what it adds up to) is carried one column further into value, and that five-box strip is both the summary and the way through the tool. Everything below the strip is a plain worksheet: questions in large bold type, answers in ruled boxes, the term of art in a margin note beside the question.\n\nTwo inks are allowed besides graphite, and each has one meaning. A highlighter stroke means \"read this first\". A red pen means \"this is a problem you need to fix\". Nothing else gets colour, so a reader learns the code in one screen and can trust it everywhere.\n\nThe density is calm, not sparse: generous rows, hairline rules between questions, heavy rules under headings. The system refuses the KPI card, the gradient hero metric and the SaaS stepper. Numbers are written down, not dramatised.",
+    "keyCharacteristics": [
+      "Graphite on near-white paper, with square 2px corners and no shadows.",
+      "Ruled boxes and rules, never floating cards.",
+      "A five-box logic model strip joined by arrows, live with the user's own figures.",
+      "Words in Atkinson Hyperlegible Next; figures in Atkinson Hyperlegible Mono.",
+      "Highlighter for \"read this first\", red pen for problems, and no other accent.",
+      "One authored motion: a highlighter stroke sweeps across a strip figure when an answer changes it."
+    ],
+    "rules": [
+      {
+        "name": "The Two Inks Rule",
+        "body": "Highlighter means only \"read this first\" and red pen means only \"fix this\". If a mark is neither, it is graphite.",
+        "section": "colors"
+      },
+      {
+        "name": "The No Accent Rule",
+        "body": "There is no brand colour. Graphite does the work; colour appears only where it carries one of the two meanings.",
+        "section": "colors"
+      },
+      {
+        "name": "The Figures Only Rule",
+        "body": "Mono is for numerals and nothing else. In \"900 a year\" or \"0.92 to 1.87\", the numbers are Mono and the words are Next. Mono is never a costume for labels, chips or headings.",
+        "section": "typography"
+      },
+      {
+        "name": "The Two Weights Rule",
+        "body": "400 and 700, nothing between. Hierarchy comes from size, rules and position.",
+        "section": "typography"
+      },
+      {
+        "name": "The Photocopy Rule",
+        "body": "If it would not survive a photocopier, it does not belong: no shadows, no gradients, no blur, no glass.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** draw structure with rules: 1.5px graphite for boxes and controls, 1px Hairline Rule for dividers, 3px graphite under the masthead and step headings.",
+      "**Do** keep the highlighter for \"read this first\" and the red pen for problems, as in the Two Inks Rule.",
+      "**Do** set numerals in Atkinson Hyperlegible Mono and every word in Atkinson Hyperlegible Next, at 400 or 700.",
+      "**Do** put the term of art in the margin beside a plain-language question, never in the question itself.",
+      "**Do** keep a short live figure in each strip tab on phones.",
+      "**Do** give every motion a reduced-motion fallback, and make focus outlines instant."
+    ],
+    "donts": [
+      "**Don't** use shadows, gradients, gradient text or glass.",
+      "**Don't** put a box inside a box, or wrap a section in a card.",
+      "**Don't** place a small label above a heading or title (a kicker or eyebrow); put the qualifier inline after it.",
+      "**Don't** use Mono for labels, chips or headings.",
+      "**Don't** use colour for anything except the two inks.",
+      "**Don't** add vertical rules or zebra stripes to tables.",
+      "**Don't** use tracking or uppercase on labels.",
+      "**Don't** use em dashes in interface copy."
+    ]
+  }
+}

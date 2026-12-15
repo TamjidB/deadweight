@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "name": "Quality of Life Framework for Canada",
+    "publisher": "Government of Canada",
+    "url": "https://www.canada.ca/en/government/system/government-wide-reporting-spending-operations/government-spending/quality-life-framework-canada.html",
+    "checked": "2026-12-14",
+    "note": "Life satisfaction, sense of meaning and purpose, and future outlook are the framework's headline indicators. Statistics Canada publishes them on its Quality of Life Hub."
+  },
+  "domains": [
+    { "id": "prosperity", "label": "Prosperity" },
+    { "id": "health", "label": "Health" },
+    { "id": "society", "label": "Society" },
+    { "id": "environment", "label": "Environment" },
+    { "id": "good-governance", "label": "Good governance" }
+  ]
+}

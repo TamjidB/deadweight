@@ -1,0 +1,129 @@
+{
+  "meta": {
+    "name": "Starter financial proxies",
+    "description": "Dollar values from Canadian public sources, each cited. Statistics Canada entries are refreshed by npm run data:fetch.",
+    "retrievedAt": "2026-12-14T17:19:58.231Z"
+  },
+  "proxies": [
+    {
+      "id": "custody-federal-day",
+      "description": "Federal custody: average cost per inmate-day",
+      "unit": "per inmate-day",
+      "value": {
+        "low": 428,
+        "central": 428,
+        "high": 428
+      },
+      "priceYear": 2023,
+      "period": "2023/2024 fiscal year",
+      "source": {
+        "title": "Operating expenditures for adult correctional services",
+        "publisher": "Statistics Canada",
+        "table": "35-10-0013-01",
+        "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3510001301",
+        "licence": "Statistics Canada Open Licence",
+        "vector": "v80747817"
+      },
+      "caveat": "This is an average based on institutional operating costs. A day out of custody does not save the full average unless capacity actually changes, so the real saving is usually lower.",
+      "statcan": {
+        "productId": 35100013,
+        "coordinate": "17.8.0.0.0.0.0.0.0.0",
+        "fiscal": true
+      }
+    },
+    {
+      "id": "custody-provincial-day",
+      "description": "Provincial and territorial custody: average cost per inmate-day",
+      "unit": "per inmate-day",
+      "value": {
+        "low": 319,
+        "central": 319,
+        "high": 319
+      },
+      "priceYear": 2023,
+      "period": "2023/2024 fiscal year",
+      "source": {
+        "title": "Operating expenditures for adult correctional services",
+        "publisher": "Statistics Canada",
+        "table": "35-10-0013-01",
+        "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3510001301",
+        "licence": "Statistics Canada Open Licence",
+        "vector": "v80747682"
+      },
+      "caveat": "This is an average based on institutional operating costs. A day out of custody does not save the full average unless capacity actually changes, so the real saving is usually lower.",
+      "statcan": {
+        "productId": 35100013,
+        "coordinate": "2.8.0.0.0.0.0.0.0.0",
+        "fiscal": true
+      }
+    },
+    {
+      "id": "wage-median-hourly",
+      "description": "Median hourly wage, all employees, Canada",
+      "unit": "per hour",
+      "value": {
+        "low": 30.77,
+        "central": 30.77,
+        "high": 30.77
+      },
+      "priceYear": 2025,
+      "period": "2025",
+      "source": {
+        "title": "Employee wages by industry, annual",
+        "publisher": "Statistics Canada",
+        "table": "14-10-0064-01",
+        "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1410006401",
+        "licence": "Statistics Canada Open Licence",
+        "vector": "v2196617"
+      },
+      "caveat": "This is a gross wage. For a job outcome, value the change in net income (wages less lost income support and taxes), and use deadweight for jobs people would have found anyway.",
+      "statcan": {
+        "productId": 14100064,
+        "coordinate": "1.4.1.1.1.1.0.0.0.0"
+      }
+    },
+    {
+      "id": "wage-average-hourly",
+      "description": "Average hourly wage, all employees, Canada",
+      "unit": "per hour",
+      "value": {
+        "low": 36.4,
+        "central": 36.4,
+        "high": 36.4
+      },
+      "priceYear": 2025,
+      "period": "2025",
+      "source": {
+        "title": "Employee wages by industry, annual",
+        "publisher": "Statistics Canada",
+        "table": "14-10-0064-01",
+        "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1410006401",
+        "licence": "Statistics Canada Open Licence",
+        "vector": "v2196615"
+      },
+      "caveat": "Often used to value volunteer time as an in-kind input. The cost of paying someone to do the same work is usually more accurate.",
+      "statcan": {
+        "productId": 14100064,
+        "coordinate": "1.2.1.1.1.1.0.0.0.0"
+      }
+    },
+    {
+      "id": "value-statistical-life",
+      "description": "Value of a statistical life",
+      "unit": "per statistical life",
+      "value": {
+        "low": 6500000,
+        "central": 6500000,
+        "high": 6500000
+      },
+      "priceYear": 2007,
+      "period": "2007",
+      "source": {
+        "title": "Canada's Cost-Benefit Analysis Guide for Regulatory Proposals (citing Policy Research Initiative, 2009)",
+        "publisher": "Treasury Board of Canada Secretariat",
+        "url": "https://wiki.gccollab.ca/Cabinet_Directive_on_Regulation_(CDR)"
+      },
+      "caveat": "Applies to small reductions in risk spread across a population, never to identifiable lives. The Guide expects departments to use this value, converted to their price year with the CPI."
+    }
+  ]
+}

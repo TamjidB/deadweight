@@ -1,0 +1,15 @@
+{
+  "name": "@deadweight/engine",
+  "version": "0.1.0",
+  "private": true,
+  "description": "SROI calculation engine: present value, scenarios, sensitivity, breakeven and honesty checks. Pure TypeScript, browser-safe, zero dependencies.",
+  "license": "MIT",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit -p ."
+  }
+}

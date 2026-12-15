@@ -1,0 +1,38 @@
+{
+  "meta": {
+    "name": "Canada's Cost-Benefit Analysis Guide for Regulatory Proposals",
+    "publisher": "Treasury Board of Canada Secretariat",
+    "edition": "updated January 2025, as listed on the Cabinet Directive on Regulation GCwiki page",
+    "url": "https://wiki.gccollab.ca/Cabinet_Directive_on_Regulation_(CDR)",
+    "checked": "2026-12-14",
+    "note": "The Cabinet Directive on Regulation is due to be replaced by the Cabinet Directive on Regulatory Competitiveness and Red Tape Reduction on 31 December 2026. Check for revised rates."
+  },
+  "rates": [
+    {
+      "id": "central",
+      "rate": 0.07,
+      "label": "Central real rate",
+      "use": "The Guide's default for regulatory proposals: the economic opportunity cost of capital."
+    },
+    {
+      "id": "social",
+      "rate": 0.03,
+      "label": "Social discount rate",
+      "use": "Allowed \"in certain circumstances (such as certain human health and environmental goods and services)\"."
+    },
+    {
+      "id": "social-low",
+      "rate": 0.026,
+      "label": "Social discount rate, low end",
+      "use": "Lower end of the Guide's Ramsey-formula calculation (2.6% to 3.18%)."
+    },
+    {
+      "id": "social-high",
+      "rate": 0.0318,
+      "label": "Social discount rate, high end",
+      "use": "Upper end of the Guide's Ramsey-formula calculation (2.6% to 3.18%)."
+    }
+  ],
+  "default": { "low": 0.026, "central": 0.03, "high": 0.07 },
+  "reference": "central"
+}
