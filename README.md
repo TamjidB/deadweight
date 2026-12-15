@@ -41,7 +41,7 @@ The app walks through a logic model in five steps. A strip of five boxes along t
 
 Each estimate is one number plus **how sure you are** (sure, fairly sure, rough guess), which sets the range it is tested across. You can set an exact range instead. The discount rate and price year live in **Settings**. Click **Try the example** to open a fictional supportive housing program, **Save** to keep a project file, and **Impact map (CSV)** to share the result.
 
-The example's central ratio is about 1.39 : 1, but 69% of its value rests on avoided custody days valued at the *average* cost per day. The breakeven table shows that if the real saving is under about $196 a day, the program returns less than it costs. That is the kind of thing this tool is built to surface.
+The example comes out at about 0.81 : 1, less than it costs on its assumptions. Most of its value is avoided days in provincial custody. Statistics Canada puts the average cost at $319 a day (2023/2024), but a day out of custody only saves that much when a unit closes, so the example counts about half. At the full average it would show about 1.28 : 1. The breakeven table shows it reaches 1 : 1 only if an avoided day saves about $235 in 2025 dollars, roughly 70% of the average. The tenants' own main outcome, feeling safe at home, is reported but not valued. Surfacing choices like these is what the tool is for.
 
 SROI ratios are not comparable across organizations. This is not financial or legal advice.
 

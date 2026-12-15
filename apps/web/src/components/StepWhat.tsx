@@ -4,7 +4,7 @@ import { cpiYears, ctx, proxyLibrary, qolDomains } from '../data';
 import { count, money } from '../format';
 import { blankOutcome, outcomeCode, stakeholderName } from '../model';
 import { TERMS } from '../plain';
-import { Estimate, Question, Segmented, TextInput } from './fields';
+import { Estimate, Question, Segmented, TextArea, TextInput } from './fields';
 import { Icon } from './Icon';
 
 interface Props {
@@ -338,6 +338,15 @@ function ProxyQuestion({ project, outcome: o, onChange }: { project: Project; ou
               <TextInput value={o.proxy.source.url} placeholder="https://" onChange={(url) => patchProxy({ source: { ...o.proxy!.source, url } })} />
             </label>
           </div>
+          <label className="field">
+            <span className="field-label">Why this figure</span>
+            <TextArea
+              grow
+              value={o.proxy.caveat}
+              placeholder="What it leaves out, or why you adjusted it"
+              onChange={(caveat) => patchProxy({ caveat })}
+            />
+          </label>
         </div>
       )}
 

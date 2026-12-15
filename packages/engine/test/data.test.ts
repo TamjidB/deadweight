@@ -30,19 +30,18 @@ describe('example project', () => {
     expect(validateProject(project)).toEqual([]);
   });
 
-  it('returns more than it costs at central values, but not in the conservative scenario', () => {
-    expect(a.central.ratio!).toBeGreaterThan(1);
-    expect(a.conservative.ratio!).toBeLessThan(1);
-    expect(a.optimistic.ratio!).toBeGreaterThan(a.central.ratio!);
+  it('returns less than it costs at central values, with a range that reaches above 1 : 1', () => {
+    expect(a.central.ratio!).toBeLessThan(1);
+    expect(a.conservative.ratio!).toBeLessThan(a.central.ratio!);
+    expect(a.optimistic.ratio!).toBeGreaterThan(1);
     expect(a.atReferenceRate.ratio!).toBeLessThan(a.central.ratio!);
   });
 
   it('demonstrates the checks it was built to show', () => {
     const ids = a.checks.map((c) => c.id);
     expect(ids).toContain('concentration');
-    expect(ids).toContain('range-crosses-one');
-    expect(ids).toContain('proxy-no-source');
     expect(ids).toContain('proxy-caveat');
+    expect(ids).not.toContain('proxy-no-source');
     expect(ids).toContain('not-valued');
     expect(ids).toContain('stakeholder-not-involved');
     expect(ids).not.toContain('unexplained-zero');

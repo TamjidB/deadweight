@@ -158,12 +158,11 @@
         "high": 3
       },
       "proxy": {
-        "libraryId": "custody-provincial-day",
-        "description": "Provincial and territorial custody: average cost per inmate-day",
+        "description": "Provincial and territorial custody: assumed saving per inmate-day, about half the average cost",
         "unit": "per inmate-day",
         "value": {
-          "low": 160,
-          "central": 319,
+          "low": 80,
+          "central": 160,
           "high": 319
         },
         "priceYear": 2023,
@@ -174,7 +173,7 @@
           "url": "https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=3510001301",
           "licence": "Statistics Canada Open Licence"
         },
-        "caveat": "This is an average based on institutional operating costs. A day out of custody does not save the full average unless capacity actually changes, so the real saving is usually lower. The low end here assumes half."
+        "caveat": "Statistics Canada puts the average cost at $319 per inmate-day (2023/2024). A day out of custody saves the full average only when capacity actually changes, such as a unit closing, so this example assumes about half is saved. It tests down to a quarter, with the full average as the high end. The half is an illustrative assumption."
       },
       "deadweight": {
         "low": 0.3,
@@ -221,18 +220,20 @@
         "high": 3
       },
       "proxy": {
-        "description": "Cost of an emergency department visit (placeholder)",
+        "description": "Direct hospital cost of an emergency department visit",
         "unit": "per visit",
         "value": {
-          "low": 250,
-          "central": 500,
-          "high": 750
+          "low": 79,
+          "central": 158,
+          "high": 304
         },
-        "priceYear": 2025,
+        "priceYear": 2018,
         "source": {
-          "title": ""
+          "title": "Hospital spending: Focus on the emergency department (Highlights, October 2020)",
+          "publisher": "Canadian Institute for Health Information",
+          "url": "https://www.cihi.ca/sites/default/files/document/hospital-spending-highlights-2020-en.pdf"
         },
-        "caveat": "Placeholder value for the example. Replace it with a cited figure before using this outcome."
+        "caveat": "CIHI's direct cost per visit for 2018–2019. The full hospital cost, adding diagnostic imaging, housekeeping and administration, was $304, used here as the high end. Most of those costs do not fall when one visit is avoided, and the low end assumes half the direct cost."
       },
       "deadweight": {
         "low": 0.15,

@@ -143,7 +143,7 @@ A monochrome graphite worksheet with exactly two marking inks.
 - **Graphite Ink** (oklch(24% 0.01 265)): body text, every structural rule and box border, filled primary buttons, selected chips and the active strip head. The page's whole drawing is done in this one ink.
 
 ### Secondary
-- **Highlighter** (oklch(91.5% 0.145 102)): the "read this first" mark. It sits behind the headline figure in the result sentence ($1.39), behind unanswered 0% reasons and "N to explain" counts, in the numbered discs of "Check these first", in text selection, and in the sweep that marks a changed strip figure.
+- **Highlighter** (oklch(91.5% 0.145 102)): the "read this first" mark. It sits behind the headline figure in the result sentence ($0.81), behind unanswered 0% reasons and "N to explain" counts, in the numbered discs of "Check these first", in text selection, and in the sweep that marks a changed strip figure.
 
 ### Tertiary
 - **Red Pen** (oklch(49% 0.17 27)): problems only. It colours the title and tag of a check the user must fix or explain, the "Fix these before relying on the result" box for an invalid project file, and the note when an exact range is out of order.
@@ -196,7 +196,7 @@ Spacing follows a fixed scale: 4, 8, 12, 16, 24, 40 and 64px. Sections within th
 Breakpoints:
 - **1060px:** strip gutters tighten to 22px and strip figures shrink.
 - **900px:** margin notes drop below their question, and the intro's three principles stack.
-- **760px:** in a project, the strip becomes five tabs that each keep a short live figure ($215K, 2, 4, −$489K, 1.39). On the intro, the example strip stacks vertically with downward arrows. Chart labels move above their bars, and the inputs table becomes stacked rows.
+- **760px:** in a project, the strip becomes five tabs that each keep a short live figure ($215K, 2, 4, −$283K, 0.81). On the intro, the example strip stacks vertically with downward arrows. Chart labels move above their bars, and the inputs table becomes stacked rows.
 
 ## Elevation & Depth
 

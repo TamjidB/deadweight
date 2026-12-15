@@ -261,7 +261,7 @@
       "kind": "custom",
       "refersTo": "strip-box",
       "description": "One column of the logic model strip: circled number and name, a live Mono figure, a sub-line. The active step fills its head with graphite.",
-      "html": "<button class=\"ds-box is-active\"><span class=\"ds-box-head\"><span class=\"ds-box-n\">5</span>What it adds up to</span><span class=\"ds-box-figure\">1.39 : 1</span><span class=\"ds-box-sub\">Range 0.16 to 4.38</span></button>",
+      "html": "<button class=\"ds-box is-active\"><span class=\"ds-box-head\"><span class=\"ds-box-n\">5</span>What it adds up to</span><span class=\"ds-box-figure\">0.81 : 1</span><span class=\"ds-box-sub\">Range 0.10 to 4.01</span></button>",
       "css": ".ds-box { display: flex; flex-direction: column; width: 220px; padding: 0 0 14px; text-align: left; font-family: 'Atkinson Hyperlegible Next', ui-sans-serif, system-ui, sans-serif; color: var(--ink, oklch(24% 0.01 265)); background: var(--white, oklch(100% 0 0)); border: 1.5px solid var(--ink, oklch(24% 0.01 265)); border-radius: 2px; cursor: pointer; } .ds-box:hover { background: var(--paper-2, oklch(95.8% 0.003 95)); } .ds-box:focus-visible { outline: 2.5px solid var(--ink, oklch(24% 0.01 265)); outline-offset: 2px; } .ds-box-head { display: flex; align-items: center; gap: 8px; min-height: 56px; padding: 8px 12px; font-weight: 700; font-size: 0.875rem; border-bottom: 1.5px solid var(--ink, oklch(24% 0.01 265)); } .ds-box.is-active .ds-box-head { background: var(--ink, oklch(24% 0.01 265)); color: var(--paper, oklch(98.6% 0.002 95)); } .ds-box-n { display: inline-grid; place-items: center; width: 24px; height: 24px; border: 1.5px solid currentColor; border-radius: 50%; font: 700 0.75rem 'Atkinson Hyperlegible Mono', ui-monospace, Menlo, monospace; } .ds-box-figure { margin: 12px 12px 2px; font: 700 1.375rem/1.2 'Atkinson Hyperlegible Mono', ui-monospace, Menlo, monospace; font-variant-numeric: tabular-nums; } .ds-box-sub { padding: 0 12px; font-size: 0.8125rem; color: var(--muted, oklch(47% 0.01 265)); }"
     },
     {
@@ -269,7 +269,7 @@
       "kind": "custom",
       "refersTo": "highlight-mark",
       "description": "The read-this-first mark, as on the result sentence figure.",
-      "html": "<p class=\"ds-sentence\">For every $1 put in, the program is forecast to create about <mark class=\"ds-mark\">$1.39</mark> in social value.</p>",
+      "html": "<p class=\"ds-sentence\">For every $1 put in, the program is forecast to create about <mark class=\"ds-mark\">$0.81</mark> in social value.</p>",
       "css": ".ds-sentence { max-width: 32ch; font: 700 1.75rem/1.22 'Atkinson Hyperlegible Next', ui-sans-serif, system-ui, sans-serif; letter-spacing: -0.02em; color: var(--ink, oklch(24% 0.01 265)); } .ds-mark { font-family: 'Atkinson Hyperlegible Mono', ui-monospace, Menlo, monospace; color: var(--ink, oklch(24% 0.01 265)); background: linear-gradient(transparent 8%, var(--hl, oklch(91.5% 0.145 102)) 8%, var(--hl, oklch(91.5% 0.145 102)) 92%, transparent 92%); padding: 0 0.2em; }"
     },
     {

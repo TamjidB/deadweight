@@ -31,7 +31,7 @@ export function summary(project: Project, a: Analysis): { lead: string; figure: 
     lead: `For every $1 put in, ${projectName(project)} ${verb} about `,
     figure: cents(r),
     tail: r < 1 ? ' in social value: less than it costs, on these assumptions.' : ' in social value.',
-    range: `Depending on the assumptions, somewhere between ${cents(cons)} and ${cents(opt)}. At the Treasury Board’s ${percent(a.referenceRate)} discount rate, ${cents(refRatio)}.`,
+    range: `If every estimate landed at its worst end at the same time, ${cents(cons)}; at its best, ${cents(opt)}. At the Treasury Board’s ${percent(a.referenceRate)} discount rate, ${cents(refRatio)}.`,
     unvalued: n ? `${plural(n, 'outcome')} ${n === 1 ? 'is' : 'are'} reported but not valued, so ${n === 1 ? 'it is' : 'they are'} not in this figure.` : '',
   };
 }
